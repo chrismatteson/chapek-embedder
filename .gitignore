@@ -198,6 +198,13 @@ cython_debug/
 #  Cursor is an AI-powered code editor. `.cursorignore` specifies files/directories to
 #  exclude from AI features like autocomplete and code analysis. Recommended for sensitive data
 #  refer to https://docs.cursor.com/context/ignore-files
+
+# Model files are large and downloaded during development only.
+src/chapek_embedder/_model/model.onnx
+src/chapek_embedder/_model/tokenizer.json
+src/chapek_embedder/_model/tokenizer_config.json
+src/chapek_embedder/_model/special_tokens_map.json
+src/chapek_embedder/_model/vocab.txt
 .cursorignore
 .cursorindexingignore
 

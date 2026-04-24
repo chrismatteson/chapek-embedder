@@ -1,0 +1,4 @@
+include README.md LICENSE MANIFEST.in
+include src/chapek_embedder/_model/*
+recursive-include scripts *.py
+recursive-include tests *.py
